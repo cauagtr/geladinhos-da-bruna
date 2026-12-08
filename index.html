@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Por que o seu geladinho vira pedra? · Teste grátis</title>
+<meta name="description" content="50 receitas de geladinho gourmet cremoso que não vira gelo + guia de como vender no WhatsApp e Instagram. Acesso na hora.">
+<meta name="claude:search" content="landing page geladinho gourmet 50 receitas guia de vendas kiwify cronometro">
+<meta property="og:title" content="50 Receitas de Geladinho Gourmet">
+<meta property="og:description" content="Cremoso de verdade. 50 sabores + guia de como vender.">
+<meta property="og:image" content="og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;700;900&display=swap" rel="stylesheet">
+<!--
+DESIGN PLAN
+VOICE: direto, de feira e de rua. Frase curta, verbo no imperativo, número grande. Sem promessa de renda.
+IDEA: "cremoso de verdade": produto na cara, preço na cara, botão na cara.
+PICTURE: fotos dos geladinhos com borda grossa preta e sombra chapada; faixa amarela de aviso.
+COLOUR and TYPE: preto #111, amarelo #FFD60A, rosa choque #FF2E63, verde de botão #16C60C; Anton para títulos, Archivo 900 para destaques.
+LAYOUT: blocos chapados alternando preto/amarelo/branco, bordas de 3px, sombra deslocada; cronômetro fixo no topo; botão fixo embaixo no celular.
+-->
+<!-- VERIFICAÇÃO DE DOMÍNIO DA META: cole aqui a meta tag que o Gerenciador de Negócios gerar -->
+<!-- PIXEL:START -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1161878169570108');fbq('track','PageView');
+</script>
+<!-- PIXEL:END -->
+<style>
+:root{--preto:#111;--amarelo:#FFD60A;--rosa:#FF2E63;--verde:#16C60C;--verde2:#0E8A08;--branco:#fff;--cinza:#555}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Archivo,system-ui,sans-serif;color:var(--preto);background:var(--branco);line-height:1.5;font-size:18px;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+h1,h2,h3,.big{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:1.28;letter-spacing:.3px}
+h2{font-size:clamp(34px,6.4vw,58px);margin-bottom:22px}
+.hl{background:var(--amarelo);padding:.04em .14em;line-height:1.28;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.hl-r{background:var(--rosa);color:#fff;padding:.04em .14em;line-height:1.28;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+section{padding:64px 0;border-bottom:3px solid var(--preto)}
+.box{border:3px solid var(--preto);box-shadow:8px 8px 0 var(--preto);background:#fff}
+
+/* botão */
+.btn{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;max-width:520px;background:var(--verde);color:#fff;text-decoration:none;
+font-family:Anton,sans-serif;font-size:26px;text-transform:uppercase;letter-spacing:.5px;padding:20px 24px;border:3px solid var(--preto);box-shadow:6px 6px 0 var(--preto);transition:transform .08s,box-shadow .08s;animation:pulse 1.6s infinite}
+.btn:hover{transform:translate(2px,2px);box-shadow:4px 4px 0 var(--preto)}
+.btn:active{transform:translate(6px,6px);box-shadow:none}
+.btn .arrow{font-size:28px}
+@keyframes pulse{0%,100%{filter:none}50%{filter:brightness(1.12)}}
+@media (prefers-reduced-motion:reduce){.btn{animation:none}}
+.sob{font-size:14px;font-weight:700;margin-top:12px;display:flex;flex-wrap:wrap;gap:6px 16px}
+.sob span::before{content:"✔ ";color:var(--verde2)}
+
+/* timer */
+.timer{position:sticky;top:0;z-index:60;background:var(--rosa);color:#fff;text-align:center;padding:10px 12px;font-weight:900;font-size:15px;text-transform:uppercase;letter-spacing:.3px;border-bottom:3px solid var(--preto)}
+.timer .clock{display:inline-block;background:var(--preto);color:var(--amarelo);font-family:Anton,sans-serif;font-size:20px;padding:2px 10px;margin-left:6px;font-variant-numeric:tabular-nums;letter-spacing:1px}
+.timer.fim{background:var(--preto)}
+.timer.urg .clock{animation:blink 1s infinite}
+@keyframes blink{50%{opacity:.4}}
+
+/* hero */
+.hero{background:var(--amarelo);padding:36px 0 56px}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center}
+.tag{display:inline-block;background:var(--preto);color:var(--amarelo);font-weight:900;font-size:14px;text-transform:uppercase;letter-spacing:1px;padding:6px 12px;margin-bottom:16px}
+.hero h1{font-size:clamp(46px,8.4vw,88px);margin-bottom:26px}
+.hero p.sub{font-size:20px;font-weight:700;margin-bottom:22px;max-width:520px}
+.preco{display:flex;align-items:flex-end;gap:14px;margin-bottom:20px;flex-wrap:wrap}
+.preco .de{font-weight:900;font-size:22px;text-decoration:line-through;text-decoration-thickness:3px;text-decoration-color:var(--rosa)}
+.preco .por{font-family:Anton,sans-serif;font-size:72px;line-height:.9}
+.preco .por small{font-size:28px;vertical-align:top}
+.preco .nota{background:var(--rosa);color:#fff;font-weight:900;font-size:14px;text-transform:uppercase;padding:6px 10px;border:3px solid var(--preto)}
+body.expirou .preco .de,body.expirou .preco .nota{display:none}
+.hero-img{position:relative}
+.hero-img img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.selo{position:absolute;top:-18px;right:-14px;width:116px;height:116px;border-radius:50%;background:var(--rosa);color:#fff;border:3px solid var(--preto);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-family:Anton,sans-serif;line-height:.95;transform:rotate(10deg);box-shadow:4px 4px 0 var(--preto)}
+.selo b{font-size:44px;font-weight:400}.selo span{font-size:16px}
+
+/* faixa */
+.faixa{background:var(--preto);color:var(--amarelo);overflow:hidden;white-space:nowrap;padding:14px 0;border-bottom:3px solid var(--preto)}
+.faixa div{display:inline-block;font-family:Anton,sans-serif;font-size:24px;text-transform:uppercase;animation:slide 26s linear infinite}
+.faixa span{margin:0 16px}.faixa span:nth-child(even){color:#fff}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* dor */
+.dor{background:var(--preto);color:#fff}
+.dor-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:10px}
+.dor .card{border:3px solid #fff;padding:22px}
+.dor .card h3{font-size:30px;margin-bottom:10px}
+.dor .ruim h3{color:var(--rosa)}.dor .bom h3{color:var(--amarelo)}
+.dor ul{list-style:none;display:grid;gap:8px;font-weight:700}
+.dor .ruim li::before{content:"✖ ";color:var(--rosa)}
+.dor .bom li::before{content:"✔ ";color:var(--amarelo)}
+
+
+/* técnica */
+.tecnica{background:#fff}
+.tec-sub{font-weight:700;font-size:18px;max-width:680px;margin-bottom:22px}
+.tec-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.tec{padding:22px;position:relative}
+.tec-n{position:absolute;top:-16px;left:-12px;width:44px;height:44px;border-radius:50%;background:var(--rosa);color:#fff;border:3px solid var(--preto);display:flex;align-items:center;justify-content:center;font-family:Anton,sans-serif;font-size:24px}
+.tec h3{font-size:34px}
+.tec-q{font-weight:900;color:var(--rosa);text-transform:uppercase;font-size:14px;margin-bottom:10px}
+.tec ul{list-style:none;display:grid;gap:8px}
+.tec li{padding-left:24px;position:relative;font-weight:600;font-size:16px}
+.tec li::before{content:"✔";position:absolute;left:0;color:var(--verde2);font-weight:900}
+.tec-tab{margin-top:24px;overflow-x:auto}
+.tec-tab table{width:100%;border-collapse:collapse;font-size:16px}
+.tec-tab th,.tec-tab td{border-bottom:2px solid var(--preto);padding:12px 14px;text-align:left}
+.tec-tab th{background:var(--amarelo);font-family:Anton,sans-serif;font-weight:400;text-transform:uppercase;font-size:18px}
+.tec-tab td:first-child{font-weight:900}
+@media (max-width:820px){.tec-grid{grid-template-columns:1fr;gap:28px}.tec-tab th,.tec-tab td{padding:10px 8px;font-size:14px}}
+
+/* recebe */
+.recebe-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:36px;align-items:center}
+.lista{list-style:none;display:grid;gap:12px;margin-top:6px}
+.lista li{display:flex;gap:12px;align-items:flex-start;font-weight:700;font-size:18px}
+.lista li::before{content:"✔";flex:none;width:30px;height:30px;background:var(--verde);color:#fff;border:3px solid var(--preto);display:flex;align-items:center;justify-content:center;font-size:16px;margin-top:-2px}
+
+/* sabores */
+.sabores{background:var(--amarelo)}
+.gal{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:10px}
+.gal figure{border:3px solid var(--preto);background:#fff;box-shadow:5px 5px 0 var(--preto)}
+.gal img{width:100%;aspect-ratio:4/5;object-fit:cover;border-bottom:3px solid var(--preto)}
+.gal figcaption{font-family:Anton,sans-serif;text-transform:uppercase;font-size:17px;padding:8px 10px}
+.mini{font-size:12px;color:var(--cinza);margin-top:14px}
+
+/* números */
+.nums{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:6px}
+.num{border:3px solid var(--preto);padding:18px;text-align:center;background:#fff;box-shadow:5px 5px 0 var(--preto)}
+.num b{display:block;font-family:Anton,sans-serif;font-size:56px;line-height:1;color:var(--rosa)}
+.num span{font-weight:900;text-transform:uppercase;font-size:14px}
+.cats{margin-top:26px;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.cat{border:3px solid var(--preto);padding:16px;background:#fff}
+.cat b{font-family:Anton,sans-serif;font-weight:400;font-size:22px;text-transform:uppercase;display:block;margin-bottom:4px}
+.cat p{font-size:15px;color:var(--cinza)}
+
+/* oferta */
+.oferta{background:var(--preto);color:#fff;text-align:center}
+.oferta .box{max-width:560px;margin:0 auto;padding:30px 24px;color:var(--preto);background:var(--amarelo);box-shadow:10px 10px 0 var(--rosa)}
+.oferta .box h3{font-size:34px;margin-bottom:12px}
+.oferta .box ul{list-style:none;text-align:left;display:grid;gap:8px;margin:0 0 18px;font-weight:700}
+.oferta .box li::before{content:"✔ ";color:var(--verde2);font-weight:900}
+.oferta .preco{justify-content:center}
+.oferta .btn{margin:0 auto}
+.oferta .tm{font-family:Anton,sans-serif;font-size:26px;text-transform:uppercase;color:var(--rosa);margin-bottom:8px}
+.oferta .sob{justify-content:center}
+
+/* garantia */
+.gar{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center;padding:28px}
+.gar .s{width:140px;height:140px;border-radius:50%;background:var(--verde);color:#fff;border:3px solid var(--preto);display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:Anton,sans-serif;text-transform:uppercase;line-height:.95;text-align:center}
+.gar .s b{font-size:60px;font-weight:400}
+.gar h3{font-size:36px;margin-bottom:8px}
+
+/* calculadora */
+.calc{background:var(--amarelo)}
+.calc-sub{font-weight:700;font-size:19px;margin-bottom:20px;max-width:620px}
+.calc-box{padding:24px;display:grid;gap:18px;max-width:640px}
+.calc-box label{display:grid;gap:8px;font-weight:900;font-size:17px}
+.calc-box label b{font-family:Anton,sans-serif;font-weight:400;font-size:26px;color:var(--rosa)}
+.calc-box input[type=range]{width:100%;accent-color:var(--rosa);height:28px}
+.calc-res{background:var(--preto);color:#fff;padding:18px;border:3px solid var(--preto);text-align:center}
+.calc-res span{display:block;font-weight:900;text-transform:uppercase;font-size:14px;color:var(--amarelo)}
+.calc-res b{display:block;font-family:Anton,sans-serif;font-weight:400;font-size:64px;line-height:1.05;color:var(--verde)}
+.calc-res small{font-size:13px;color:#ccc}
+
+/* faq */
+.faq details{border:3px solid var(--preto);margin-bottom:10px;background:#fff}
+.faq summary{list-style:none;cursor:pointer;padding:16px 50px 16px 16px;font-weight:900;font-size:18px;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:16px;top:50%;transform:translateY(-50%);font-family:Anton,sans-serif;font-size:28px}
+.faq details[open] summary{background:var(--amarelo);border-bottom:3px solid var(--preto)}
+.faq details[open] summary::after{content:"–"}
+.faq details p{padding:14px 16px;font-size:17px}
+
+footer{background:var(--preto);color:#aaa;font-size:13px;text-align:center;padding:26px 0 110px}
+footer a{color:#aaa}
+
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--amarelo);border-top:3px solid var(--preto);padding:10px 12px calc(10px + env(safe-area-inset-bottom));display:none;align-items:center;gap:10px;transform:translateY(110%);transition:transform .2s}
+.sticky.on{transform:none}
+.sticky .p{font-family:Anton,sans-serif;font-size:28px;line-height:1}
+.sticky .p small{display:block;font-family:Archivo,sans-serif;font-weight:900;font-size:11px;text-transform:uppercase;color:var(--rosa)}
+.sticky .btn{flex:1;font-size:20px;padding:14px 10px;box-shadow:4px 4px 0 var(--preto)}
+
+@media (max-width:820px){
+  section{padding:48px 0}
+  .hero{padding:24px 0 44px}
+  .hero-grid,.recebe-grid,.dor-grid{grid-template-columns:1fr}
+  .hero-img{max-width:340px;margin:8px auto 0}
+  .gal{grid-template-columns:repeat(2,1fr)}
+  .nums{grid-template-columns:repeat(2,1fr)}
+  .cats{grid-template-columns:1fr 1fr}
+  .gar{grid-template-columns:1fr;justify-items:center;text-align:center}
+  .sticky{display:flex}
+  .preco .por{font-size:64px}
+}
+
+/* ===== QUIZ ===== */
+#quiz{min-height:100vh;background:var(--amarelo);display:flex;flex-direction:column}
+.qtop{background:var(--preto);color:var(--amarelo);padding:12px 16px;display:flex;align-items:center;gap:12px;border-bottom:3px solid var(--preto)}
+.qtop .marca{font-family:Anton,sans-serif;text-transform:uppercase;font-size:18px;letter-spacing:.5px;white-space:nowrap}
+.qbar{flex:1;height:14px;background:#333;border:2px solid var(--amarelo)}
+.qbar i{display:block;height:100%;width:0;background:var(--rosa);transition:width .3s}
+.qbody{flex:1;width:100%;max-width:620px;margin:0 auto;padding:28px 20px 40px}
+.qstep{display:none;animation:qin .25s ease}
+.qstep.on{display:block}
+@keyframes qin{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.qnum{font-weight:900;font-size:14px;text-transform:uppercase;letter-spacing:1px;margin-bottom:10px}
+.qstep h2{font-size:clamp(32px,7.5vw,48px);margin-bottom:10px}
+.qstep .qsub{font-weight:700;font-size:17px;margin-bottom:20px}
+.opts{display:grid;gap:12px}
+.opt{display:flex;align-items:center;gap:14px;width:100%;text-align:left;background:#fff;border:3px solid var(--preto);box-shadow:5px 5px 0 var(--preto);padding:16px;font:700 18px Archivo,sans-serif;color:var(--preto);cursor:pointer;transition:transform .08s,box-shadow .08s}
+.opt:hover{background:#FFF6C2}
+.opt:active,.opt.sel{transform:translate(4px,4px);box-shadow:1px 1px 0 var(--preto);background:var(--rosa);color:#fff}
+.opt .e{font-size:26px;flex:none}
+.qback{margin-top:18px;background:none;border:0;font:900 14px Archivo,sans-serif;text-transform:uppercase;text-decoration:underline;cursor:pointer;color:var(--preto)}
+.qintro img{width:100%;max-width:360px;margin:0 auto 18px;aspect-ratio:1/1;object-fit:cover}
+.qintro .btn{margin:22px auto 0}
+.qintro p.mini2{text-align:center;font-weight:700;font-size:14px;margin-top:12px}
+.analise{text-align:center;padding-top:30px}
+.analise ul{list-style:none;display:grid;gap:12px;max-width:420px;margin:24px auto 0;text-align:left}
+.analise li{font-weight:900;font-size:18px;opacity:.25;transition:opacity .3s}
+.analise li.ok{opacity:1}
+.analise li.ok::before{content:"✔ ";color:var(--verde2)}
+.spin{width:64px;height:64px;border:8px solid var(--preto);border-top-color:var(--rosa);border-radius:50%;margin:0 auto;animation:sp 0.9s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+
+/* diagnóstico */
+.diag{background:var(--preto);color:#fff;padding:40px 0 48px;border-bottom:3px solid var(--preto)}
+.diag .tag{background:var(--rosa);color:#fff}
+.diag h2{color:#fff}
+.diag-grid{display:grid;gap:14px;margin-top:18px}
+.dcard{border:3px solid #fff;padding:18px}
+.dcard b.t{display:block;font-family:Anton,sans-serif;font-weight:400;text-transform:uppercase;font-size:24px;color:var(--amarelo);margin-bottom:6px}
+.dcard p{font-size:17px}
+.dcard.meta b.n{font-family:Anton,sans-serif;font-weight:400;font-size:54px;color:var(--verde);line-height:1}
+.diag .mini{color:#bbb}
+</style>
+</head>
+<body>
+
+<div id="quiz">
+  <div class="qtop"><span class="marca">Geladinho Gourmet</span><div class="qbar"><i id="qbar"></i></div></div>
+  <div class="qbody">
+
+    <div class="qstep qintro on" data-step="0">
+      <img class="box" src="sabor-ninho-nutella.jpg" alt="Geladinho de Ninho com Nutella cremoso">
+      <h2>Por que o seu geladinho <span class="hl-r">vira pedra?</span></h2>
+      <p class="qsub">Responde 8 perguntas rápidas e descobre o que está travando o seu geladinho e quanto dá pra tirar vendendo.</p>
+      <button class="btn" type="button" id="qstart">Começar o teste <span class="arrow">→</span></button>
+      <p class="mini2">Leva menos de 1 minuto · 100% grátis</p>
+    </div>
+
+    <div class="qstep" data-step="1" data-key="exp">
+      <div class="qnum">Pergunta 1 de 8</div>
+      <h2>Você já faz geladinho?</h2>
+      <div class="opts">
+        <button class="opt" data-v="nunca"><span class="e">🙋‍♀️</span>Nunca fiz, quero aprender</button>
+        <button class="opt" data-v="casa"><span class="e">🏠</span>Já fiz pra família, mas não vendo</button>
+        <button class="opt" data-v="vendo"><span class="e">🛍️</span>Já vendo, mas quero melhorar</button>
+        <button class="opt" data-v="confeiteira"><span class="e">🎂</span>Sou confeiteira e quero incluir no cardápio</button>
+      </div>
+    </div>
+
+    <div class="qstep" data-step="2" data-key="prob">
+      <div class="qnum">Pergunta 2 de 8</div>
+      <h2>Qual o maior problema do seu geladinho?</h2>
+      <div class="opts">
+        <button class="opt" data-v="pedra"><span class="e">🧊</span>Vira pedra de gelo</button>
+        <button class="opt" data-v="aguado"><span class="e">💧</span>Fica aguado, sem sabor</button>
+        <button class="opt" data-v="cremoso"><span class="e">😕</span>Não fica cremoso, parece picolé</button>
+        <button class="opt" data-v="vaza"><span class="e">🫠</span>Vaza no saquinho ou derrete rápido</button>
+        <button class="opt" data-v="medo"><span class="e">🤷‍♀️</span>Nunca fiz, tenho medo de errar</button>
+      </div>
+    </div>
+
+    <div class="qstep" data-step="3" data-key="textura">
+      <div class="qnum">Pergunta 3 de 8</div>
+      <h2>Quando você morde, como fica?</h2>
+      <div class="opts">
+        <button class="opt" data-v="cristal"><span class="e">❄️</span>Duro, com cristais de gelo</button>
+        <button class="opt" data-v="arenoso"><span class="e">🏖️</span>Arenoso, "areia" na boca</button>
+        <button class="opt" data-v="macio"><span class="e">🍦</span>Macio, mas sem aquela cremosidade</button>
+        <button class="opt" data-v="naosei"><span class="e">❓</span>Ainda não sei</button>
+      </div>
+    </div>
+
+    <div class="qstep" data-step="4" data-key="italiana">
+      <div class="qnum">Pergunta 4 de 8</div>
+      <h2>Conhece a técnica da <span class="hl-r">massa italiana?</span></h2>
+      <p class="qsub">A base batida com liga neutra e emulsificante, o mesmo princípio do gelato.</p>
+      <div class="opts">
+        <button class="opt" data-v="nunca"><span class="e">🙅‍♀️</span>Nunca ouvi falar</button>
+        <button class="opt" data-v="ouvi"><span class="e">👂</span>Já ouvi, mas não sei usar</button>
+        <button class="opt" data-v="erro"><span class="e">😩</span>Já tentei e não deu certo</button>
+        <button class="opt" data-v="uso"><span class="e">✅</span>Uso e funciona</button>
+      </div>
+    </div>
+
+    <div class="qstep" data-step="5" data-key="motivo">
+      <div class="qnum">Pergunta 5 de 8</div>
+      <h2>Por que você quer fazer geladinho?</h2>
+      <div class="opts">
+        <button class="opt" data-v="extra"><span class="e">💸</span>Renda extra no fim do mês</button>
+        <button class="opt" data-v="semrenda"><span class="e">🆘</span>Estou sem renda e preciso começar</button>
+        <button class="opt" data-v="confeitaria"><span class="e">🧁</span>Aumentar o faturamento da minha confeitaria</button>
+        <button class="opt" data-v="familia"><span class="e">❤️</span>Fazer pra família, sem vender</button>
+      </div>
+    </div>
+
+    <div class="qstep" data-step="6" data-key="meta">
+      <div class="qnum">Pergunta 6 de 8</div>
+      <h2>Quanto você queria tirar por mês?</h2>
+      <div class="opts">
+        <button class="opt" data-v="500"><span class="e">🙂</span>Até R$ 500</button>
+        <button class="opt" data-v="1500"><span class="e">😃</span>De R$ 500 a R$ 1.500</button>
+        <button class="opt" data-v="3000"><span class="e">🤩</span>De R$ 1.500 a R$ 3.000</button>
+        <button class="opt" data-v="5000"><span class="e">🚀</span>Mais de R$ 3.000</button>
+      </div>
+    </div>
+
+    <div class="qstep" data-step="7" data-key="venda">
+      <div class="qnum">Pergunta 7 de 8</div>
+      <h2>O que mais te trava pra vender?</h2>
+      <div class="opts">
+        <button class="opt" data-v="preco"><span class="e">🧮</span>Não sei quanto cobrar</button>
+        <button class="opt" data-v="divulgar"><span class="e">📣</span>Não sei divulgar</button>
+        <button class="opt" data-v="vergonha"><span class="e">🙈</span>Tenho vergonha de oferecer</button>
+        <button class="opt" data-v="produto"><span class="e">🧊</span>Meu produto ainda não está bom</button>
+        <button class="opt" data-v="nada"><span class="e">😎</span>Nada, só quero sabores novos</button>
+      </div>
+    </div>
+
+    <div class="qstep" data-step="8" data-key="tempo">
+      <div class="qnum">Pergunta 8 de 8</div>
+      <h2>Quanto tempo você tem pra produzir?</h2>
+      <div class="opts">
+        <button class="opt" data-v="pouco"><span class="e">⏱️</span>Algumas horas por semana</button>
+        <button class="opt" data-v="tarde"><span class="e">🌤️</span>Uma ou duas tardes por semana</button>
+        <button class="opt" data-v="varios"><span class="e">📅</span>Vários dias por semana</button>
+        <button class="opt" data-v="todo"><span class="e">🔥</span>Todo dia</button>
+      </div>
+    </div>
+
+    <div class="qstep analise" data-step="9">
+      <div class="spin"></div>
+      <h2 style="margin-top:22px">Analisando suas respostas…</h2>
+      <ul id="anaList">
+        <li>Textura do seu geladinho</li>
+        <li>Técnica da base</li>
+        <li>Sua meta de renda</li>
+        <li>Seu plano de vendas</li>
+      </ul>
+    </div>
+
+    <button class="qback" type="button" id="qback" style="display:none">← voltar</button>
+  </div>
+</div>
+
+
+<div id="resultado" hidden>
+<section class="diag">
+  <div class="wrap">
+    <span class="tag">Seu resultado</span>
+    <h2 id="dTitulo">O problema está na base</h2>
+    <div class="diag-grid">
+      <div class="dcard"><b class="t">Por que acontece</b><p id="dPorque"></p></div>
+      <div class="dcard"><b class="t">A massa italiana</b><p id="dItaliana"></p></div>
+      <div class="dcard meta"><b class="t">Sua meta</b><b class="n" id="dQtd"></b><p id="dMeta"></p></div>
+      <div class="dcard"><b class="t">Pra vender</b><p id="dVenda"></p></div>
+    </div>
+    <p class="mini" style="margin-top:12px">Estimativa com custo médio de R$ 2,50 e venda a R$ 8 por unidade. Não é garantia de ganho: depende de quanto você produz, divulga e vende.</p>
+    <div style="margin-top:24px"><a class="btn" href="oferta.html" id="irLanding">Quero resolver isso <span class="arrow">→</span></a></div>
+  </div>
+</section>
+<footer><div class="wrap"><p>© 2026 Geladinho Gourmet · <a href="privacidade.html">Política de Privacidade</a></p><p>Este site não é afiliado ao Facebook nem à Meta.</p></div></footer>
+</div>
+
+<script>
+/* ===================== QUIZ ===================== */
+(function(){
+  var R = {}, atual = 0, TOTAL = 8;
+  var steps = [].slice.call(document.querySelectorAll('.qstep'));
+  var bar = document.getElementById('qbar'), back = document.getElementById('qback');
+  function px(ev, data){ try{ if(window.fbq) fbq('trackCustom', ev, data||{}); }catch(_){} }
+  function mostra(n){
+    atual = n;
+    steps.forEach(function(s){ s.classList.toggle('on', +s.dataset.step === n); });
+    bar.style.width = Math.min(100, (n / (TOTAL + 1)) * 100) + '%';
+    back.style.display = (n >= 1 && n <= TOTAL) ? 'inline-block' : 'none';
+    window.scrollTo(0, 0);
+  }
+  document.getElementById('qstart').onclick = function(){ px('QuizInicio'); mostra(1); };
+  back.onclick = function(){ if(atual > 1) mostra(atual - 1); };
+  steps.forEach(function(s){
+    s.querySelectorAll('.opt').forEach(function(b){
+      b.onclick = function(){
+        s.querySelectorAll('.opt').forEach(function(x){ x.classList.remove('sel'); });
+        b.classList.add('sel'); R[s.dataset.key] = b.dataset.v;
+        setTimeout(function(){ if(atual < TOTAL) mostra(atual + 1); else analisar(); }, 220);
+      };
+    });
+  });
+  function analisar(){
+    mostra(TOTAL + 1);
+    var lis = document.querySelectorAll('#anaList li'), i = 0;
+    var iv = setInterval(function(){ if(lis[i]) lis[i].classList.add('ok'); i++; if(i > lis.length){ clearInterval(iv); resultado(true); } }, 650);
+  }
+
+  var PORQUE = {
+    pedra: 'Geladinho que vira pedra é base com muita água e pouca gordura e corpo. A água congela solta e forma cristal. Com creme de leite, amido no ponto certo (ou liga neutra), a água fica presa e o geladinho fica macio.',
+    aguado: 'Sabor fraco vem de base rala: pouco sólido pra segurar o sabor. A base cremosa cozida dá corpo, e o sabor entra depois que ela esfria, sem diluir.',
+    cremoso: 'Fica com cara de picolé quando falta gordura e emulsão. O creme de leite e o ponto de "mingau ralo" (ou a liga + emulsificante) são o que dão textura de sorvete.',
+    vaza: 'Vazamento e derretimento rápido quase sempre são base ensacada quente, saquinho cheio demais ou fechado errado. O livro mostra o ponto de esfriar e o nó certo.',
+    medo: 'O erro mais comum de quem começa é pular a base e ir direto pro sabor. Começando pela base cremosa, todos os 50 sabores saem do mesmo jeito: macios.'
+  };
+  var ITALIANA = {
+    nunca: 'É uma base batida com liga neutra e emulsificante, que segura a água e deixa o geladinho aerado como gelato. No livro tem ela e também a base cozida, pra você escolher a que fica melhor na sua cozinha.',
+    ouvi: 'O segredo é a proporção: 1 colher de liga neutra e 1 de emulsificante pra cada litro de leite, batendo 5 minutos. Está no livro, junto com a base cozida.',
+    erro: 'Quando a massa italiana dá errado, quase sempre é medida de liga e emulsificante ou tempo de batida. O livro traz as quantidades certas e uma base cozida que não depende desses ingredientes.',
+    uso: 'Ótimo! Então o que você ganha são os 50 sabores e as coberturas trufadas em cima da base que você já domina.'
+  };
+  var VENDA = {
+    preco: 'O guia ensina a calcular o custo de cada unidade (ingrediente + saquinho + etiqueta) e a montar o preço de venda.',
+    divulgar: 'O guia mostra como fotografar com o celular, postar no Status e no Instagram e vender nos grupos do bairro.',
+    vergonha: 'O guia tem mensagens prontas pra oferecer no WhatsApp sem parecer forçado.',
+    produto: 'Primeiro a base: com o geladinho cremoso, fica muito mais fácil oferecer, porque o produto vende sozinho na primeira mordida.',
+    nada: 'Então aproveita os 50 sabores pra renovar o cardápio todo mês.'
+  };
+  var METAS = { '500': 500, '1500': 1500, '3000': 3000, '5000': 5000 };
+
+  function resultado(novo){
+    var prob = R.prob || 'pedra', it = R.italiana || 'nunca', meta = METAS[R.meta] || 1500, vd = R.venda || 'preco';
+    var titulos = { pedra:'Seu geladinho vira pedra por causa da base', aguado:'Seu geladinho fica aguado por causa da base', cremoso:'Falta cremosidade na sua base', vaza:'O problema está no ponto de ensacar', medo:'Você precisa começar pela base certa' };
+    document.getElementById('dTitulo').textContent = titulos[prob];
+    document.getElementById('dPorque').textContent = PORQUE[prob];
+    document.getElementById('dItaliana').textContent = ITALIANA[it];
+    if (R.motivo === 'familia') {
+      document.getElementById('dQtd').textContent = '50 sabores';
+      document.getElementById('dMeta').textContent = 'Pra família, dá pra fazer uma fornada de um sabor diferente por semana durante quase um ano.';
+    } else {
+      var porDia = Math.ceil(meta / (5.5 * 26));
+      document.getElementById('dQtd').textContent = porDia + ' por dia';
+      document.getElementById('dMeta').textContent = 'Pra chegar perto de R$ ' + meta.toLocaleString('pt-BR') + ' por mês, a conta é vender uns ' + porDia + ' geladinhos por dia, 26 dias no mês, a R$ 8 cada (lucro de cerca de R$ 5,50 por unidade).';
+    }
+    document.getElementById('dVenda').textContent = VENDA[vd];
+    try{ localStorage.setItem('gg_quiz', JSON.stringify(R)); }catch(_){}
+    if (novo) { px('QuizCompleto', R); try{ if(window.fbq) fbq('track','Lead',{content_name:'Quiz geladinho'}); }catch(_){} }
+    document.getElementById('quiz').style.display = 'none';
+    document.getElementById('resultado').hidden = false;
+    window.scrollTo(0, 0);
+  }
+
+  // quem já fez o quiz volta direto pro resultado
+  if (/[?&]refazer=1/.test(location.search)) { try{ localStorage.removeItem('gg_quiz'); }catch(_){} }
+  try{ var salvo = JSON.parse(localStorage.getItem('gg_quiz') || 'null'); if (salvo) { R = salvo; resultado(false); return; } }catch(_){}
+  mostra(0);
+})();
+
+/* =================== CONFIGURE AQUI =================== */
+// Endereço da landing page (pode ser outro site). Os UTMs do anúncio vão junto.
+var LANDING_URL = 'oferta.html';
+/* ====================================================== */
+(function(){
+  var a = document.getElementById('irLanding');
+  function destino(){ var q = location.search ? location.search.slice(1).replace(/(^|&)refazer=1/,'') : ''; q=q.replace(/^&/,''); return q ? LANDING_URL + (LANDING_URL.indexOf('?')>-1?'&':'?') + q : LANDING_URL; }
+  a.href = destino();
+  a.addEventListener('click', function(){ try{ if(window.fbq) fbq('trackCustom','QuizIrOferta'); }catch(_){} });
+})();
+</script>
+</body>
+</html>
