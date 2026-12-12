@@ -20,6 +20,7 @@ PICTURE: fotos dos geladinhos com borda grossa preta e sombra chapada; faixa ama
 COLOUR and TYPE: preto #111, amarelo #FFD60A, rosa choque #FF2E63, verde de botão #16C60C; Anton para títulos, Archivo 900 para destaques.
 LAYOUT: blocos chapados alternando preto/amarelo/branco, bordas de 3px, sombra deslocada; cronômetro fixo no topo; botão fixo embaixo no celular.
 -->
+<!-- SCRIPT DE UTMs DA UTMIFY: cole aqui -->
 <!-- VERIFICAÇÃO DE DOMÍNIO DA META: cole aqui a meta tag que o Gerenciador de Negócios gerar -->
 <!-- PIXEL:START -->
 <script>
@@ -71,6 +72,8 @@ font-family:Anton,sans-serif;font-size:26px;text-transform:uppercase;letter-spac
 .preco .por small{font-size:28px;vertical-align:top}
 .preco .nota{background:var(--rosa);color:#fff;font-weight:900;font-size:14px;text-transform:uppercase;padding:6px 10px;border:3px solid var(--preto)}
 body.expirou .preco .de,body.expirou .preco .nota{display:none}
+body.sem-cronometro .timer,body.sem-cronometro .preco .de,body.sem-cronometro .preco .nota,body.sem-cronometro .oferta .tm{display:none}
+body.sem-cronometro #stickyNota{visibility:hidden}
 .hero-img{position:relative}
 .hero-img img{width:100%;aspect-ratio:3/4;object-fit:cover}
 .selo{position:absolute;top:-18px;right:-14px;width:116px;height:116px;border-radius:50%;background:var(--rosa);color:#fff;border:3px solid var(--preto);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-family:Anton,sans-serif;line-height:.95;transform:rotate(10deg);box-shadow:4px 4px 0 var(--preto)}
@@ -255,7 +258,7 @@ footer a{color:#aaa}
         <span class="por preco-valor"><small>R$</small>19,90</span>
         <span class="nota" id="heroNota">só por <span class="mm">9</span> min</span>
       </div>
-      <a class="btn" href="#" data-checkout>Quero comprar agora <span class="arrow">→</span></a>
+      <a class="btn" href="https://pay.kiwify.com.br/M00MkLH" data-checkout>Quero comprar agora <span class="arrow">→</span></a>
       <div class="sob"><span>Acesso na hora no e-mail</span><span>Pix ou cartão</span><span>7 dias de garantia</span></div>
     </div>
     <div class="hero-img">
@@ -366,7 +369,7 @@ footer a{color:#aaa}
       <figure><img src="sabor-frutas-vermelhas.jpg" alt="Geladinhos de frutas vermelhas" loading="lazy"><figcaption>Frutas verm.</figcaption></figure>
     </div>
     <p class="mini">Imagens ilustrativas.</p>
-    <div style="margin-top:30px"><a class="btn" href="#" data-checkout>Quero comprar agora <span class="arrow">→</span></a></div>
+    <div style="margin-top:30px"><a class="btn" href="https://pay.kiwify.com.br/M00MkLH" data-checkout>Quero comprar agora <span class="arrow">→</span></a></div>
   </div>
 </section>
 
@@ -408,7 +411,7 @@ footer a{color:#aaa}
       </div>
     </div>
     <p class="mini">Simulação com base no custo médio das receitas. Não é garantia de ganho: o resultado depende de quanto você produz, divulga e vende na sua região.</p>
-    <div style="margin-top:26px"><a class="btn" href="#" data-checkout>Quero comprar agora <span class="arrow">→</span></a></div>
+    <div style="margin-top:26px"><a class="btn" href="https://pay.kiwify.com.br/M00MkLH" data-checkout>Quero comprar agora <span class="arrow">→</span></a></div>
   </div>
 </section>
 
@@ -429,7 +432,7 @@ footer a{color:#aaa}
         <span class="de">R$ 29,90</span>
         <span class="por preco-valor"><small>R$</small>19,90</span>
       </div>
-      <a class="btn" href="#" data-checkout>Quero comprar agora <span class="arrow">→</span></a>
+      <a class="btn" href="https://pay.kiwify.com.br/M00MkLH" data-checkout>Quero comprar agora <span class="arrow">→</span></a>
       <div class="sob"><span>Pagamento seguro</span><span>Pix ou cartão</span></div>
     </div>
   </div>
@@ -453,7 +456,7 @@ footer a{color:#aaa}
     <details><summary>Nunca fiz. Consigo?</summary><p>Consegue. O livro começa pela base cremosa, que é onde todo mundo erra.</p></details>
     <details><summary>Vou ganhar dinheiro?</summary><p>O guia ensina custo, preço e como divulgar. Quanto você vende depende de você produzir, divulgar e da sua região. Não prometemos faturamento.</p></details>
     <details><summary>E se eu não gostar?</summary><p>7 dias de garantia. Pede o reembolso e recebe o valor inteiro.</p></details>
-    <div style="margin-top:30px"><a class="btn" href="#" data-checkout>Quero comprar agora <span class="arrow">→</span></a></div>
+    <div style="margin-top:30px"><a class="btn" href="https://pay.kiwify.com.br/M00MkLH" data-checkout>Quero comprar agora <span class="arrow">→</span></a></div>
   </div>
 </section>
 
@@ -466,14 +469,14 @@ footer a{color:#aaa}
 
 <div class="sticky" id="sticky">
   <div class="p"><span class="preco-txt">R$ 19,90</span><small id="stickyNota">acaba em <span class="mm2">09:00</span></small></div>
-  <a class="btn" href="#" data-checkout>Comprar agora →</a>
+  <a class="btn" href="https://pay.kiwify.com.br/M00MkLH" data-checkout>Comprar agora →</a>
 </div>
 
 
 <script>
 /* =================== CONFIGURE AQUI =================== */
 // 1. Link do checkout da Kiwify com o preço de oferta (R$ 19,90)
-var CHECKOUT_URL = 'https://pay.kiwify.com.br/SEU-LINK-AQUI';
+var CHECKOUT_URL = 'https://pay.kiwify.com.br/M00MkLH';
 // 2. Oferta de 9 minutos por visitante. Quando zera, a página mostra o preço cheio
 //    e os botões vão pro CHECKOUT_NORMAL (crie na Kiwify uma oferta de R$ 29,90).
 var MINUTOS_OFERTA = 9;
@@ -482,12 +485,18 @@ var PRECO_NORMAL = '29,90', VALOR_NORMAL = 29.90;
 var CHECKOUT_NORMAL = 'https://pay.kiwify.com.br/LINK-DO-PRECO-CHEIO';
 /* ====================================================== */
 function iniciarOferta(){
+  var TEM_PRECO_CHEIO = !/LINK-DO-PRECO|SEU-LINK/.test(CHECKOUT_NORMAL);
+  if (!TEM_PRECO_CHEIO) {
+    // ainda não existe a oferta de R$ 29,90 na Kiwify: preço fixo, sem cronômetro e sem preço riscado
+    MINUTOS_OFERTA = 1e9;
+    document.body.classList.add('sem-cronometro');
+  }
   var KEY='gg_oferta_inicio', inicio;
   try{ inicio = parseInt(localStorage.getItem(KEY),10); if(!inicio){ inicio = Date.now(); localStorage.setItem(KEY, inicio); } }catch(_){ inicio = Date.now(); }
   var fim = inicio + MINUTOS_OFERTA*60000;
   function ativa(){ return Date.now() < fim; }
   function link(){
-    var base = ativa() ? CHECKOUT_URL : CHECKOUT_NORMAL;
+    var base = (!TEM_PRECO_CHEIO || ativa()) ? CHECKOUT_URL : CHECKOUT_NORMAL;
     var q = location.search ? location.search.slice(1) : '';
     return q ? base + (base.indexOf('?')>-1?'&':'?') + q : base;
   }
@@ -496,9 +505,9 @@ function iniciarOferta(){
     a.href = link();
     a.addEventListener('click', function(e){
       e.preventDefault();
-      try{ if(window.fbq) fbq('track','InitiateCheckout',{value: ativa()?VALOR_OFERTA:VALOR_NORMAL, currency:'BRL'}); }catch(_){}
+      // InitiateCheckout e Purchase são enviados pela Kiwify (evita contar duas vezes)
+      try{ if(window.fbq) fbq('trackCustom','CliqueComprar'); }catch(_){}
       var u = link();
-      if (/SEU-LINK|LINK-DO-PRECO/.test(u)) { var o=document.getElementById('comprar'); if(o) o.scrollIntoView({behavior:'smooth'}); return; }
       setTimeout(function(){ location.href = u; }, 150);
     });
   });
